@@ -1,0 +1,1 @@
+# hamilton-hs-athletics-site
